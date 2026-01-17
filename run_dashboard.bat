@@ -1,0 +1,3 @@
+@echo off
+echo Starting Churn Prediction Dashboard...
+streamlit run app.py
